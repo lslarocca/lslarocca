@@ -47,8 +47,7 @@ export function buildMetadata({
   };
 }
 
-export const personLd = {
-  "@context": "https://schema.org",
+const person = {
   "@type": "Person",
   name: site.name,
   url: site.url,
@@ -80,6 +79,22 @@ export const personLd = {
     "Core Web Vitals",
     "Acessibilidade",
   ],
+};
+
+export const personLd = { "@context": "https://schema.org", ...person };
+
+export const profilePageLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: `${site.url}/sobre/`,
+  mainEntity: person,
+};
+
+export const contactPageLd = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  url: `${site.url}/contato/`,
+  mainEntity: person,
 };
 
 export const websiteLd = {
