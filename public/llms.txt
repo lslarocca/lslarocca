@@ -1,6 +1,27 @@
 # Lucas Larocca
 
-> Desenvolvedor Full Stack na CNN Brasil. Construo interfaces em Next.js, React, TypeScript e Tailwind CSS, APIs REST em Node.js e PHP, e WordPress VIP tradicional ou headless. Foco em performance (Core Web Vitals), acessibilidade e integrações para produtos de grande audiência.
+> Desenvolvedor Full Stack na CNN Brasil. Construo e mantenho produtos web de grande audiência de ponta a ponta: front end em Next.js, React, TypeScript e Tailwind CSS, APIs REST em Node.js e PHP, e CMS WordPress VIP tradicional ou headless. Foco em performance (Core Web Vitals), acessibilidade (WCAG 2.1 AA) e integrações.
+
+## Perfil
+
+- Nome: Lucas Larocca
+- Cargo: Desenvolvedor Full Stack na CNN Brasil
+- Local: São Paulo, Brasil
+- Idioma: português (pt-BR)
+- Contato: lucassouzalarocca@gmail.com
+- Currículo: https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca
+- LinkedIn: https://www.linkedin.com/in/lucaslarocca/
+- GitHub: https://github.com/lslarocca
+
+## Experiência
+
+- CNN Brasil — Desenvolvedor Full Stack (set. 2024 – atual). Modernização do front end para Next.js e TypeScript, componentes do novo site, produtos CNN Money, Stocks e Eleições 2026.
+- Agência Nambbu — Desenvolvedor Web Front-end (out. 2022 – set. 2024).
+- Namarka — Desenvolvedor Front-end (jan. 2021 – jul. 2022).
+
+## Competências
+
+React, Next.js, TypeScript, JavaScript, Node.js, PHP, Tailwind CSS, shadcn/ui, WordPress VIP, Headless CMS, PostgreSQL, MySQL, Docker, Git/GitHub, CI/CD, New Relic, Postman.
 
 ## Páginas
 
@@ -11,11 +32,11 @@
 
 ## Cases
 
-- [Stocks CNN Brasil](https://lucaslarocca.com/projetos/stocks-cnn/): cotações em Next.js com shadcn/ui e widgets TradingView.
-- [Eleições 2026 — CNN Brasil](https://lucaslarocca.com/projetos/eleicoes-2026/): perfis, busca e estatísticas de candidatos.
+- [Stocks CNN Brasil](https://lucaslarocca.com/projetos/stocks-cnn/): site de cotações em Next.js com shadcn/ui e widgets TradingView, com renderização estática e cache para alta concorrência.
+- [Eleições 2026 na CNN Brasil](https://lucaslarocca.com/projetos/eleicoes-2026/): páginas de perfil, busca e estatísticas de candidatos com geração estática, SEO técnico e dados estruturados.
 
-## Links
+## Deploy
 
-- Currículo: https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca
-- LinkedIn: https://www.linkedin.com/in/lucaslarocca/
-- GitHub: https://github.com/lslarocca
+- Site estático (Next.js `output: export`) servido por Caddy em VPS Linux.
+- Atualização automática por timer systemd a cada 5 minutos via `git pull` e build.
+- Código-fonte: https://github.com/lslarocca/lslarocca
