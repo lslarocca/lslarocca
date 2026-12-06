@@ -1,58 +1,60 @@
-### Olá 👋 Eu sou o Lucas
+<div align="center">
 
-<img align='right' src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300">
+# Lucas Larocca
 
-<h3>👨‍💻 Sobre mim</h3>
+**Desenvolvedor Full Stack na CNN Brasil**
+Next.js · React · TypeScript · Node.js · PHP · WordPress Headless
 
-- 🚀 &nbsp; **Desenvolvedor Full Stack** especializado em soluções web modernas
-- 💻 &nbsp; Criando experiências digitais excepcionais com código limpo e escalável
-- 🎯 &nbsp; Focado em performance, usabilidade e boas práticas de desenvolvimento
-- 📈 &nbsp; Sempre explorando novas tecnologias e metodologias
-- ⚡ &nbsp; Transformando ideias em realidade através da programação
+[Portfólio](https://lucaslarocca.com) · [Currículo](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca) · [LinkedIn](https://www.linkedin.com/in/lucaslarocca/) · [GitHub](https://github.com/lslarocca)
 
-<h3>🛠 Tech Stack Principal</h3>
-
-**Backend & CMS**
-- ⚙️ &nbsp; PHP | WordPress | Gutenberg Blocks
-- 🗃️ &nbsp; MySQL | MariaDB
-
-**Frontend & Frameworks**
-- ⚛️ &nbsp; React | Next.js 
-- 📝 &nbsp; TypeScript | JavaScript (ES6+) | HTML5 | CSS3
-- 🎨 &nbsp; Tailwind CSS | Bootstrap
-
-**Ferramentas & DevOps**
-- 🐳 &nbsp; Docker | Containerização
-- 🔀 &nbsp; Git | GitHub
-- 🎯 &nbsp; Figma | Design Systems
-
-**WordPress Ecosystem**
-- 🔧 &nbsp; Gutenberg | Oxygen Builder | Elementor
-- 🚀 &nbsp; Custom Themes & Plugins | REST API
-
-<h3>💼 Experiência</h3>
-
-- ✅ &nbsp; Desenvolvimento de soluções web completas e escaláveis
-- ✅ &nbsp; Projetos WordPress: sites institucionais, e-commerce e aplicações customizadas
-- ✅ &nbsp; Aplicações React/Next.js com TypeScript, priorizando performance e SEO
-- ✅ &nbsp; Implementação de ambientes Docker para desenvolvimento e deploy
-- ✅ &nbsp; Criação de componentes reutilizáveis e blocos Gutenberg personalizados
-
-<h3>🌱 Atualmente</h3>
-
-- 🔥 &nbsp; Aprofundando conhecimentos em **arquitetura de software** e **otimização de performance**
-- 🚀 &nbsp; Expandindo expertise em **Node.js** para desenvolvimento backend completo
-- 📱 &nbsp; Explorando **React Native** para desenvolvimento mobile multiplataforma
+</div>
 
 ---
 
-<h3>🤝🏻 Vamos Conversar?</h3>
+## Sobre
 
-<p align="center">
-<a href="https://www.linkedin.com/in/lucaslarocca"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Lucas%20Larocca-0077B5?style=flat-square&logo=linkedin"></a>
-<a href="https://www.instagram.com/luucaslarocca"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@luucaslarocca-E4405F?style=flat-square&logo=instagram"></a>
-</p>
+Desenvolvedor Full Stack na CNN Brasil, onde construo e mantenho produtos web de grande audiência de ponta a ponta — do front end em Next.js à API em Node.js/PHP e ao CMS WordPress VIP. Gosto de resolver problemas de produto na raiz: performance, escalabilidade e experiência do usuário.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lslarocca&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
+Ajudei a modernizar a plataforma migrando o front end para **Next.js e TypeScript**, criei os componentes do novo site e entreguei produtos como **CNN Money**, **Stocks** e **Eleições 2026**. Trabalho com performance sob alta concorrência e acessibilidade (WCAG 2.1 AA).
+
+Também construo e opero minha própria infraestrutura de produtividade com IA — gateway de modelos, memória de longo prazo para agentes e um agente pessoal no Telegram — usando Claude Code e opencode no dia a dia.
+
+## Stack
+
+**Front-end**
+React · Next.js · TypeScript · JavaScript · Tailwind CSS · shadcn/ui · HTML5 · CSS/SCSS · Core Web Vitals · Acessibilidade
+
+**Back-end & dados**
+Node.js · PHP · APIs REST · PostgreSQL · MySQL
+
+**CMS**
+WordPress · WordPress VIP · Headless CMS · Gutenberg
+
+**DevOps & ferramentas**
+Docker · Git/GitHub · GitHub Actions · CI/CD · Observabilidade (New Relic, Sentry, Netdata) · Postman · Figma
+
+**IA & agentes**
+MCPs · Claude Code · opencode
+
+## Projetos
+
+- **Stocks CNN Brasil** — cotações em Next.js com shadcn/ui e widgets TradingView. → [stocks.cnnbrasil.com.br](https://stocks.cnnbrasil.com.br/)
+- **Eleições 2026 — CNN Brasil** — perfis, busca e estatísticas de candidatos. → [cnnbrasil.com.br/eleicoes/2026](https://www.cnnbrasil.com.br/eleicoes/2026/candidatos/estatisticas/)
+- **Hermes** — agente pessoal no Telegram integrado ao gateway 9router. → [hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com/)
+- **9router** — gateway self-hosted de LLMs com roteamento e fallback entre modelos.
+- **ai-memory** — memória de longo prazo para agentes de código. → [github.com/akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
+- **herdr** — app desktop open-source para orquestrar terminais e agentes. → [herdr.dev](https://herdr.dev/)
+
+## Experiência
+
+- **CNN Brasil** — Desenvolvedor Full Stack · set. 2024 – atual
+- **Agência Nambbu** — Desenvolvedor Web Front-end · out. 2022 – set. 2024
+- **Namarka** — Desenvolvedor Front-end · jan. 2021 – jul. 2022
+
+---
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/lucaslarocca/) · [Currículo](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
+
+</div>

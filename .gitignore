@@ -1,0 +1,12 @@
+# deps and build artifacts
+node_modules/
+.next/
+out/
+
+# environment
+.env
+.env.*
+
+# system
+.DS_Store
+Thumbs.db
