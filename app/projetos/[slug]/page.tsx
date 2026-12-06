@@ -35,6 +35,9 @@ export default async function CasePage({
   const { slug } = await params;
   const item = getCaseBySlug(slug);
   if (!item) notFound();
+  const related = getAllCases()
+    .filter((other) => other.slug !== item.slug)
+    .slice(0, 2);
 
   return (
     <article className="flex flex-col gap-6">
@@ -110,6 +113,27 @@ export default async function CasePage({
       <div className="max-w-none">
         <MDXRemote source={item.content} components={mdxComponents} />
       </div>
+
+      {related.length > 0 && (
+        <section className="flex flex-col gap-3 border-t border-border pt-6">
+          <h2 className="text-xl font-semibold tracking-tight">
+            Outros projetos
+          </h2>
+          <ul className="flex flex-col gap-3">
+            {related.map((other) => (
+              <li key={other.slug}>
+                <Link
+                  href={`/projetos/${other.slug}/`}
+                  className="font-medium underline underline-offset-4"
+                >
+                  {other.title}
+                </Link>
+                <p className="text-sm text-muted-foreground">{other.summary}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </article>
   );
 }
