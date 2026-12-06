@@ -32,6 +32,7 @@ React, Next.js, TypeScript, JavaScript, Node.js, PHP, Tailwind CSS, shadcn/ui, W
 
 ## Cases
 
+- [CNN Brasil](https://lucaslarocca.com/projetos/cnn-brasil/): migração do front end do portal para Next.js e TypeScript, com CMS WordPress VIP headless.
 - [Stocks CNN Brasil](https://lucaslarocca.com/projetos/stocks-cnn/): site de cotações em Next.js com shadcn/ui e widgets TradingView, com renderização estática e cache para alta concorrência.
 - [Eleições 2026 na CNN Brasil](https://lucaslarocca.com/projetos/eleicoes-2026/): páginas de perfil, busca e estatísticas de candidatos com geração estática, SEO técnico e dados estruturados.
 
