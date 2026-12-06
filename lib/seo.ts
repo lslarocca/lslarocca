@@ -1,0 +1,124 @@
+import type { Metadata } from "next";
+import { site } from "./site";
+import type { CaseEntry } from "./schema";
+
+export const keywords = [
+  "Lucas Larocca",
+  "desenvolvedor full stack",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Node.js",
+  "PHP",
+  "WordPress Headless",
+  "CNN Brasil",
+  "São Paulo",
+];
+
+export function buildMetadata({
+  title,
+  description,
+  path,
+}: {
+  title: string;
+  description: string;
+  path: string;
+}): Metadata {
+  const url = `${site.url}${path}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: site.name,
+      locale: "pt_BR",
+      type: "website",
+      images: [{ url: "/og.png", width: 1200, height: 630, alt: site.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/og.png"],
+    },
+  };
+}
+
+export const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: site.name,
+  url: site.url,
+  jobTitle: site.jobTitle,
+  email: `mailto:${site.email}`,
+  worksFor: { "@type": "Organization", name: site.company },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: site.location,
+    addressCountry: "BR",
+  },
+  sameAs: [site.links.cv, site.links.linkedin, site.links.github],
+  knowsAbout: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "PHP",
+    "WordPress Headless",
+    "APIs REST",
+    "Core Web Vitals",
+    "Acessibilidade",
+  ],
+};
+
+export const websiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: site.name,
+  url: site.url,
+  inLanguage: "pt-BR",
+  description: site.description,
+};
+
+export function caseLd(item: CaseEntry) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: item.title,
+    description: item.summary,
+    url: `${site.url}/projetos/${item.slug}/`,
+    inLanguage: "pt-BR",
+    keywords: item.stack.join(", "),
+    author: { "@type": "Person", name: site.name, url: site.url },
+    ...(item.links.live ? { sameAs: [item.links.live] } : {}),
+  };
+}
+
+export function breadcrumbLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: `${site.url}${item.path}`,
+    })),
+  };
+}
+
+export function itemListLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: `${site.url}${item.path}`,
+    })),
+  };
+}
