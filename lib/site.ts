@@ -1,6 +1,6 @@
 export const site = {
   name: "Lucas Larocca",
-  title: "Lucas Larocca — Desenvolvedor Full Stack",
+  title: "Lucas Larocca | Desenvolvedor Full Stack",
   description:
     "Desenvolvedor Full Stack na CNN Brasil. Next.js, React, TypeScript, Node.js e WordPress Headless. Produtos web rápidos e escaláveis para grande audiência.",
   url: "https://lucaslarocca.com",

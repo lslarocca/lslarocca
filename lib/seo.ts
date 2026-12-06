@@ -52,9 +52,17 @@ export const personLd = {
   "@type": "Person",
   name: site.name,
   url: site.url,
+  description: site.description,
+  image: `${site.url}/og.png`,
   jobTitle: site.jobTitle,
   email: `mailto:${site.email}`,
   worksFor: { "@type": "Organization", name: site.company },
+  hasOccupation: {
+    "@type": "Occupation",
+    name: site.jobTitle,
+    occupationLocation: { "@type": "City", name: "São Paulo" },
+    skills: "Next.js, React, TypeScript, Node.js, PHP, WordPress VIP",
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: site.location,
@@ -94,6 +102,18 @@ export function caseLd(item: CaseEntry) {
     keywords: item.stack.join(", "),
     author: { "@type": "Person", name: site.name, url: site.url },
     ...(item.links.live ? { sameAs: [item.links.live] } : {}),
+  };
+}
+
+export function faqLd(items: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
   };
 }
 
