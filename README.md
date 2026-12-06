@@ -65,6 +65,7 @@ Também construo e opero minha própria infraestrutura de produtividade com IA: 
 **IA e agentes**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![opencode](https://img.shields.io/badge/opencode-000000?style=flat-square&logo=terminal&logoColor=white)
 
@@ -84,9 +85,9 @@ Também construo e opero minha própria infraestrutura de produtividade com IA: 
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=lslarocca&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lslarocca&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-![GitHub streak](https://streak-stats.demolab.com/?user=lslarocca&theme=tokyonight&hide_border=true)
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/languages.svg)
+![GitHub streak](./profile/streak.svg)
 
 </div>
 
