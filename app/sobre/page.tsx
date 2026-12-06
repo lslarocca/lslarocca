@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { JsonLd } from "@/components/seo/json-ld";
 import { buttonVariants } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import { breadcrumbLd, buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Sobre",
   description: site.headline,
-};
+  path: "/sobre/",
+});
 
 const experiencia = [
   {
@@ -52,6 +55,12 @@ const skills = [
 export default function SobrePage() {
   return (
     <div className="flex flex-col gap-12">
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Início", path: "/" },
+          { name: "Sobre", path: "/sobre/" },
+        ])}
+      />
       <header className="flex flex-col gap-3">
         <h1 className="text-3xl font-semibold tracking-tight">
           {site.name}

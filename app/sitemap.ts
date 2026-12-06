@@ -9,15 +9,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
   const staticRoutes = [
-    "",
-    "projetos/",
-    "sobre/",
-    "contato/",
-  ].map((path) => ({
-    url: `${base}${path}`,
+    { path: "", priority: 1, changeFrequency: "weekly" as const },
+    { path: "projetos/", priority: 0.9, changeFrequency: "weekly" as const },
+    { path: "sobre/", priority: 0.8, changeFrequency: "monthly" as const },
+    { path: "contato/", priority: 0.7, changeFrequency: "monthly" as const },
+  ].map((route) => ({
+    url: `${base}${route.path}`,
     lastModified: now,
-    changeFrequency: "weekly" as const,
-    priority: path === "" ? 1 : 0.8,
+    changeFrequency: route.changeFrequency,
+    priority: route.priority,
   }));
 
   const caseRoutes = getAllCases().map((item) => ({

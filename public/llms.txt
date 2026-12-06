@@ -1,0 +1,21 @@
+# Lucas Larocca
+
+> Desenvolvedor Full Stack na CNN Brasil. Construo interfaces em Next.js, React, TypeScript e Tailwind CSS, APIs REST em Node.js e PHP, e WordPress VIP tradicional ou headless. Foco em performance (Core Web Vitals), acessibilidade e integrações para produtos de grande audiência.
+
+## Páginas
+
+- [Início](https://lucaslarocca.com/): apresentação e destaques de projetos.
+- [Projetos](https://lucaslarocca.com/projetos/): cases e projetos.
+- [Sobre](https://lucaslarocca.com/sobre/): experiência, competências e currículo.
+- [Contato](https://lucaslarocca.com/contato/): LinkedIn, GitHub e currículo.
+
+## Cases
+
+- [Stocks CNN Brasil](https://lucaslarocca.com/projetos/stocks-cnn/): cotações em Next.js com shadcn/ui e widgets TradingView.
+- [Eleições 2026 — CNN Brasil](https://lucaslarocca.com/projetos/eleicoes-2026/): perfis, busca e estatísticas de candidatos.
+
+## Links
+
+- Currículo: https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca
+- LinkedIn: https://www.linkedin.com/in/lucaslarocca/
+- GitHub: https://github.com/lslarocca

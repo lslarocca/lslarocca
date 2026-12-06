@@ -1,5 +1,10 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
+
+const links = [
+  { href: site.links.cv, label: "Currículo" },
+  { href: site.links.linkedin, label: "LinkedIn" },
+  { href: site.links.github, label: "GitHub" },
+];
 
 export function SiteFooter() {
   return (
@@ -9,15 +14,17 @@ export function SiteFooter() {
           © {new Date().getFullYear()} {site.name}
         </p>
         <div className="flex gap-4">
-          <Link href={site.links.cv} className="hover:text-foreground">
-            Currículo
-          </Link>
-          <Link href={site.links.linkedin} className="hover:text-foreground">
-            LinkedIn
-          </Link>
-          <Link href={site.links.github} className="hover:text-foreground">
-            GitHub
-          </Link>
+          {links.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-md px-1 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            >
+              {link.label}
+            </a>
+          ))}
         </div>
       </div>
     </footer>

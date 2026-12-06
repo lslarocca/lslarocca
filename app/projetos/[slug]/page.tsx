@@ -3,8 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { mdxComponents } from "@/components/mdx-components";
+import { JsonLd } from "@/components/seo/json-ld";
 import { Badge } from "@/components/ui/badge";
 import { getAllCases, getCaseBySlug } from "@/lib/content";
+import { breadcrumbLd, buildMetadata, caseLd } from "@/lib/seo";
 
 export function generateStaticParams() {
   return getAllCases().map((item) => ({ slug: item.slug }));
@@ -18,10 +20,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const item = getCaseBySlug(slug);
   if (!item) return {};
-  return {
+  return buildMetadata({
     title: item.title,
     description: item.summary,
-  };
+    path: `/projetos/${item.slug}/`,
+  });
 }
 
 export default async function CasePage({
@@ -35,6 +38,14 @@ export default async function CasePage({
 
   return (
     <article className="flex flex-col gap-6">
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Início", path: "/" },
+          { name: "Projetos", path: "/projetos/" },
+          { name: item.title, path: `/projetos/${item.slug}/` },
+        ])}
+      />
+      <JsonLd data={caseLd(item)} />
       <div className="flex flex-col gap-3">
         <Link
           href="/projetos/"
