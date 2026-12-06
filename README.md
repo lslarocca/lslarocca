@@ -8,7 +8,7 @@
 Next.js · React · TypeScript · Node.js · PHP · WordPress Headless
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucaslarocca.com-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white)](https://lucaslarocca.com)
-[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-lucaslarocca-0a0a0a?style=for-the-badge&logo=readthedocs&logoColor=white)](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-lucaslarocca-0a0a0a?style=for-the-badge)](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucaslarocca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucaslarocca/)
 [![GitHub](https://img.shields.io/badge/GitHub-lslarocca-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lslarocca)
 [![Gmail](https://img.shields.io/badge/Gmail-lucassouzalarocca-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucassouzalarocca@gmail.com)
@@ -122,7 +122,7 @@ Também construo e opero minha própria infraestrutura de produtividade com IA: 
 
 [![Portfólio](https://img.shields.io/badge/lucaslarocca.com-0a0a0a?style=flat-square&logo=vercel&logoColor=white)](https://lucaslarocca.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucaslarocca/)
-[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-0a0a0a?style=flat-square&logo=readthedocs&logoColor=white)](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-0a0a0a?style=flat-square)](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
 
 ![Profile views](https://komarev.com/ghpvc/?username=lslarocca&style=flat-square&color=0a0a0a)
 
