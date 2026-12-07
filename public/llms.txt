@@ -8,7 +8,7 @@
 - Cargo: Desenvolvedor Full Stack na CNN Brasil
 - Local: São Paulo, Brasil
 - Idioma: português (pt-BR)
-- Contato: lucassouzalarocca@gmail.com
+- Contato: contato@lucaslarocca.com
 - Currículo: https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca
 - LinkedIn: https://www.linkedin.com/in/lucaslarocca/
 - GitHub: https://github.com/lslarocca

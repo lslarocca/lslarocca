@@ -11,7 +11,7 @@ Next.js · React · TypeScript · Node.js · PHP · WordPress Headless
 [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-lucaslarocca-0a0a0a?style=for-the-badge)](https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucaslarocca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucaslarocca/)
 [![GitHub](https://img.shields.io/badge/GitHub-lslarocca-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lslarocca)
-[![Gmail](https://img.shields.io/badge/Gmail-lucassouzalarocca-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucassouzalarocca@gmail.com)
+[![Email](https://img.shields.io/badge/Email-contato%40lucaslarocca.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@lucaslarocca.com)
 
 </div>
 

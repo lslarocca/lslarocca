@@ -9,7 +9,7 @@ export const site = {
   jobTitle: "Desenvolvedor Full Stack",
   company: "CNN Brasil",
   location: "São Paulo, Brasil",
-  email: "lucassouzalarocca@gmail.com",
+  email: "contato@lucaslarocca.com",
   links: {
     cv: "https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca",
     linkedin: "https://www.linkedin.com/in/lucaslarocca/",
