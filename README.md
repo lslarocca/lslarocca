@@ -85,7 +85,6 @@ Também construo e opero minha própria infraestrutura de produtividade com IA: 
 
 <div align="center">
 
-![GitHub stats](./profile/stats.svg)
 ![Top languages](./profile/languages.svg)
 ![GitHub streak](./profile/streak.svg)
 
@@ -112,7 +111,7 @@ Também construo e opero minha própria infraestrutura de produtividade com IA: 
 
 ## Formação e idiomas
 
-- **Bacharelado em Engenharia de Produção** · Anhanguera Educacional · 2013 a 2022
+- **Bacharelado em Engenharia de Produção** · Anhanguera Educacional
 - **Inglês** profissional pleno · **Chinês** básico
 
 ---

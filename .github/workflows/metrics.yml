@@ -17,15 +17,6 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          filename: profile/stats.svg
-          template: classic
-          config_timezone: America/Sao_Paulo
-          config_theme: tokyonight
-          base: header, activity, community, repositories
-
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
           filename: profile/languages.svg
           config_timezone: America/Sao_Paulo
           config_theme: tokyonight
