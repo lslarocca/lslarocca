@@ -10,6 +10,7 @@ export const site = {
   company: "CNN Brasil",
   location: "São Paulo, Brasil",
   email: "contato@lucaslarocca.com",
+  gtmId: "GTM-PMSJ5M68",
   links: {
     cv: "https://cv.lucaslarocca.com/lucassouzalarocca/lucas-larocca",
     linkedin: "https://www.linkedin.com/in/lucaslarocca/",
